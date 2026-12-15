@@ -68,6 +68,6 @@
     "effect": "workspace:^"
   },
   "dependencies": {
-    "tedious": "^20.0.0"
+    "tedious": "^20.4.1"
   }
 }
